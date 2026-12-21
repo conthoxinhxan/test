@@ -10,7 +10,7 @@ namespace ConsoleApp1
     {
         static async void Main(string[] args)
         {
-            await LoadData();
+            Console.WriteLine("ditconmemeay");
         }
 
         public async Task LoadData()
