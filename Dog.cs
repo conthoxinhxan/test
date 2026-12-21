@@ -28,6 +28,11 @@ namespace ConsoleApp1
             Console.WriteLine("ditconmemeay");
             Console.WriteLine("ditconmemeay");
             Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
 
 
             EyeColor = eyeColor;
