@@ -24,6 +24,11 @@ namespace ConsoleApp1
             Age = age;
             Weight = weight;
             Color = color;
+            Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
+            Console.WriteLine("ditconmemeay");
+
 
             EyeColor = eyeColor;
         }
